@@ -49,4 +49,49 @@ router.post("/to-pdf", upload.single("file"), (req, res) => {
   }
 });
 
+// router.post("/to-pdf", upload.single("file"), (req, res) => {
+//   try {
+//     const workbook = xlsx.readFile(req.file.path);
+//     const sheetName = workbook.SheetNames[0];
+//     const sheetData = xlsx.utils.sheet_to_json(workbook.Sheets[sheetName]);
+
+//     const pdfPath = `converted/${Date.now()}.pdf`;
+//     const doc = new PDFDocument();
+//     const writeStream = fs.createWriteStream(pdfPath);
+//     doc.pipe(writeStream);
+
+//     sheetData.forEach((row) => {
+//       doc.text(JSON.stringify(row));
+//       doc.moveDown();
+//     });
+
+//     doc.end();
+//     writeStream.on("finish", () =>{
+      
+//     res.json({ pdfUrl:`/${pdfPath}`})
+//   });
+
+
+//   } catch (err) {
+//     console.error(err);
+//     res.status(500).json({ error: "Excel → PDF failed" });
+//   }
+// });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 export default router;
+
+

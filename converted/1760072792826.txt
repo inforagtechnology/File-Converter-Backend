@@ -1,0 +1,82 @@
+
+
+{"Extracted Text":""}
+{"Extracted Text":""}
+{"Extracted Text":"{\"Extracted Text\":\"\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"SUMMARY\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"KEY PROJECTS\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"EDUCATION\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"SKILLS\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Indore\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"akshaypatel10.g@gmail.com\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"9926595561\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"AKSHAY PATEL\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Experienced React.js developer with 
+understanding of front-end "}
+{"Extracted Text":"development principles and best practices.\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Proficient in building dynamic, responsive web 
+applications using "}
+{"Extracted Text":"React.js, Redux, and other modern libraries\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"and frameworks. scalability, and maintainability. 
+Strong knowledge of "}
+{"Extracted Text":"JavaScript, ES6, HTML, and CSS. Familiar\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"with back-end development concepts and 
+technologies, such as "}
+{"Extracted Text":"Node.js and Express.js Passionate about learning\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"new technologies and continuously improving 
+development skills\"}"}
+
+{"Extracted Text":"{\"Extracted Text\":\"Project Title: Rental Room Search Portal\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Project Description: Indore India Based Room 
+Search Portal.\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Create Your Account. Sign up as a property 
+owner or tenant\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"        Search your requirements from find room 
+options.\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Technologies Used: React.js, Node.js, Express.js, 
+MongoDB,\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"HTML, CSS, JavaScript, Git\"}"}
+{"Extracted Text":""}
+{"Extracted Text":"{\"Extracted Text\":\"Relevant Skills: Front-end development, UI/UX 
+design,\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"responsive design, API integration, project 
+management\"}"}
+{"Extracted Text":"{\"Extracted Text\":\".\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Bachelor's Degree in Computer Science\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"2020 – 2023\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"HTML5\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"CSS 3\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"JavaScript\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Bootstrap 5 \"}"}
+{"Extracted Text":"{\"Extracted Text\":\"React js\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Node js\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Express js\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"MongoDB\"}"}
+
+{"Extracted Text":"{\"Extracted Text\":\"EROOMRENT\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Bsc-CS\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Shri J. H. S. Gujarati Innovative Collage of\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Commerce and Science Indore\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"LinkeIn GitHub\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"    Project Title: Online Bookstore Website\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Project Description: Developed a functional 
+online bookstore\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"website using React.js and Node.js. The website 
+allows users to\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"browse books, and complete purchases 
+securely\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Technologies Used: React.js, Node.js, Express.js, 
+MongoDB,\"}"}
+{"Extracted Text":""}
+{"Extracted Text":"{\"Extracted Text\":\"HTML, CSS, JavaScript, Git\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Relevant Skills: Front-end development, UI/UX 
+design,\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"responsive design, API integration, project 
+management\"}"}
+{"Extracted Text":"{\"Extracted Text\":\".\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"E-COMMERCE webside\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"Universal IT computer education\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"       Indore\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"CERTIFICATIONS\"}"}
+{"Extracted Text":"{\"Extracted Text\":\"React Developer\"}"}

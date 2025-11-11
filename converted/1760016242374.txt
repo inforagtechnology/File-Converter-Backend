@@ -1,0 +1,61 @@
+
+
+{"Extracted Text":""}
+{"Extracted Text":""}
+{"Extracted Text":"SUMMARY"}
+{"Extracted Text":"KEY PROJECTS"}
+{"Extracted Text":"EDUCATION"}
+{"Extracted Text":"SKILLS"}
+{"Extracted Text":"Indore"}
+{"Extracted Text":"akshaypatel10.g@gmail.com"}
+{"Extracted Text":"9926595561"}
+{"Extracted Text":"AKSHAY PATEL"}
+{"Extracted Text":"Experienced React.js developer with understanding of front-end 
+development principles and best practices."}
+{"Extracted Text":"Proficient in building dynamic, responsive web applications using 
+React.js, Redux, and other modern libraries"}
+{"Extracted Text":"and frameworks. scalability, and maintainability. Strong knowledge of 
+JavaScript, ES6, HTML, and CSS. Familiar"}
+{"Extracted Text":"with back-end development concepts and technologies, such as 
+Node.js and Express.js Passionate about learning"}
+{"Extracted Text":"new technologies and continuously improving development skills"}
+{"Extracted Text":"Project Title: Rental Room Search Portal"}
+{"Extracted Text":"Project Description: Indore India Based Room Search Portal."}
+{"Extracted Text":"Create Your Account. Sign up as a property owner or tenant"}
+{"Extracted Text":"        Search your requirements from find room options."}
+{"Extracted Text":"Technologies Used: React.js, Node.js, Express.js, MongoDB,"}
+{"Extracted Text":"HTML, CSS, JavaScript, Git"}
+
+{"Extracted Text":"Relevant Skills: Front-end development, UI/UX design,"}
+{"Extracted Text":"responsive design, API integration, project management"}
+{"Extracted Text":"."}
+{"Extracted Text":"Bachelor's Degree in Computer Science"}
+{"Extracted Text":"2020 – 2023"}
+{"Extracted Text":"HTML5"}
+{"Extracted Text":"CSS 3"}
+{"Extracted Text":"JavaScript"}
+{"Extracted Text":"Bootstrap 5 "}
+{"Extracted Text":"React js"}
+{"Extracted Text":"Node js"}
+{"Extracted Text":"Express js"}
+{"Extracted Text":"MongoDB"}
+{"Extracted Text":"EROOMRENT"}
+{"Extracted Text":"Bsc-CS"}
+{"Extracted Text":"Shri J. H. S. Gujarati Innovative Collage of"}
+{"Extracted Text":"Commerce and Science Indore"}
+{"Extracted Text":"LinkeIn GitHub"}
+{"Extracted Text":"    Project Title: Online Bookstore Website"}
+{"Extracted Text":"Project Description: Developed a functional online bookstore"}
+{"Extracted Text":"website using React.js and Node.js. The website allows users to"}
+{"Extracted Text":"browse books, and complete purchases securely"}
+{"Extracted Text":"Technologies Used: React.js, Node.js, Express.js, MongoDB,"}
+
+{"Extracted Text":"HTML, CSS, JavaScript, Git"}
+{"Extracted Text":"Relevant Skills: Front-end development, UI/UX design,"}
+{"Extracted Text":"responsive design, API integration, project management"}
+{"Extracted Text":"."}
+{"Extracted Text":"E-COMMERCE webside"}
+{"Extracted Text":"Universal IT computer education"}
+{"Extracted Text":"       Indore"}
+{"Extracted Text":"CERTIFICATIONS"}
+{"Extracted Text":"React Developer"}

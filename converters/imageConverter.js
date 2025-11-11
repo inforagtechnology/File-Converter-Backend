@@ -7,7 +7,7 @@ import { fromPath } from "pdf2pic";
 const router = express.Router();
 const upload = multer({ dest: "uploads/" }); // temp upload folder
 
-/* ----------------- Image → PDF ----------------- */
+
 router.post("/image-to-pdf", upload.single("file"), async (req, res) => {
   try {
     if (!req.file) return res.status(400).json({ error: "No file uploaded" });

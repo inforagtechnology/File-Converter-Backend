@@ -1,0 +1,188 @@
+
+
+
+
+{"":""}
+
+{"":"Tax Invoice"}
+
+{"":"Vision Technology"}
+
+{"":"206, 4th Floor, Kanchan Sagar"}
+
+{"":"NR. Industry House,A.B. Road"}
+
+{"":"INDORE (M.P.) - 452001"}
+
+{"":"MOB: 9826060664"}
+
+{"":"GSTIN/UIN: 23AAIFV9681Q1Z5"}
+
+{"":"State Name :  Madhya Pradesh, Code : 23"}
+
+{"":"Contact : 4701663,9826060664,9826093836"}
+
+{"":"E-Mail : visiontasc@gmail.com"}
+
+{"":"www.visiontechnologyindore.com"}
+
+{"":"Buyer (Bill to)"}
+
+{"":"Japan Sales"}
+
+{"":"212, Usha Nagar Main, Ranjeet Hanumaan "}
+
+{"":"Road Indore"}
+
+{"":"GSTIN/UIN:23CUNPK6132Q1Z3"}
+
+{"":"State Name :Madhya Pradesh, Code : 23"}
+
+{"":"Contact person:Ameet Kumar Punjabi"}
+
+{"":"Contact:9826080034"}
+
+{"":"E-Mail:japansalesindore@gmail.com"}
+
+{"":"Invoice No."}
+
+{"":"GST/0492/25-26"}
+
+
+
+{"":"Delivery Note"}
+
+{"":"Reference No. & Date."}
+
+{"":"Buyer’s Order No."}
+
+{"":"Dispatch Doc No."}
+
+{"":"Dispatched through"}
+
+{"":"Dated"}
+
+{"":"9-Jun-25"}
+
+{"":"Mode/Terms of Payment"}
+
+{"":"Other References"}
+
+{"":"Dated"}
+
+{"":"Delivery Note Date"}
+
+{"":"Destination"}
+
+{"":"Terms of Delivery"}
+
+{"":"SlDescription of GoodsAmountperRateRateQuantityHSN/SAC"}
+
+{"":"No.(Incl. of Tax)"}
+
+{"":"1"}
+
+{"":"Tally Software Services - Silver4,500.00"}
+
+{"":"nos4,500.005,310.00"}
+
+{"":"1 nos"}
+
+{"":"998313"}
+
+{"":"For Sl No. :- 746138241"}
+
+{"":"C GST"}
+
+{"":"405.00"}
+
+
+
+{"":"S GST"}
+
+{"":"405.00"}
+
+{"":"Totalrs 5,310.00"}
+
+{"":"1 nos"}
+
+{"":"Amount Chargeable (in words)E. & O.E"}
+
+{"":"Indian Rupees Five Thousand Three Hundred Ten Only"}
+
+{"":"HSN/SACTotalSGST/UTGSTCGSTTaxable"}
+
+{"":"Tax AmountAmountRateAmountRateValue"}
+
+{"":"998313810.00405.009%405.009%4,500.00"}
+
+{"":"Total810.00405.00405.004,500.00"}
+
+{"":"Tax Amount (in words)  :"}
+
+{"":"Indian Rupees Eight Hundred Ten Only"}
+
+{"":"We are not responsible for any payment made to any personal account. Please 
+
+make all "}
+
+{"":"payments in Firm account only\r"}
+
+{"":"Remarks:"}
+
+{"":"AMAN"}
+
+{"":"Company’s PAN :"}
+
+{"":"AAIFV9681Q"}
+
+{"":"Company’s Bank Details"}
+
+{"":"Bank Name:"}
+
+{"":"HDFC Bank"}
+
+{"":"A/c No.:"}
+
+{"":"50200053535523"}
+
+
+
+{"":"Branch & IFS Code:"}
+
+{"":"INDORE & HDFC0000036"}
+
+{"":"Bank Name (2) :"}
+
+{"":"A/c No. :"}
+
+{"":"Branch & IFS Code :"}
+
+{"":"Declaration :"}
+
+{"":"Receiver’s"}
+
+{"":"For Vision Technology"}
+
+{"":"Signature"}
+
+{"":"1. payment should be made in favour of M/s "}
+
+{"":"vision Technology by cheque/DD/Cash same "}
+
+{"":"days of installations otherwise intrest @24% p.a. "}
+
+{"":"will be charged. . 2. All warranties of products "}
+
+{"":"sold will be covered by respective manufacturer "}
+
+{"":"as per thair policies. 3.Goods once sold can not "}
+
+{"":"be taken back or exchanged.4.If cheque is "}
+
+{"":"Authorised Signatory"}
+
+{"":"SUBJECT TO INDORE JURISDICTION"}
+
+{"":"This is a Computer Generated Invoice"}
+

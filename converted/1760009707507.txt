@@ -1,0 +1,33 @@
+
+
+ 
+Tally Education Test – Technical Requirements  
+ 
+Proctored: 
+ Browser: 
+Chrome: version 75 and above   
+Firefox: version 70 and above 
+Recommended: Latest version of Chrome/Firefox 
+Camera: 
+Minimum: 0.5 MP 
+Recommended: 1MP 
+ Internet Bandwidth: 
+  Minimum: 512 KBPS 
+  Recommended: 1MBPS and above 
+ Operating System: 
+  Minimum: Windows 7 and above (i.e. Win 7, Win 8, Win 8.1, Win 10) 
+  Recommended: Windows 10 
+ 
+Non-Proctored:  
+ Browser: 
+Chrome: version 49 and above 
+Firefox: version 65 and above 
+Edge: version 18 and above 
+Safari: version 6 and above 
+Recommended: Latest version of Chrome/Firefox/Edge/Safari 
+ 
+General Instructions: 
+• Close all other applications on your system before starting the test.  
+• Ensure that you have a stable internet connection with a good speed. 
+• Ensure that pop-ups and cookies are enabled in your browser settings. 
+• Ensure that you are not running any ad-blockers on your browser. 
