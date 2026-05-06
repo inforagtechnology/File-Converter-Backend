@@ -1,0 +1,16 @@
+# Ignore uploaded files
+uploads/
+
+# Ignore converted output files
+converted/
+
+# Ignore temp files
+temp/
+
+
+
+# Ignore all generated files
+*.pdf
+*.docx
+*.mp4
+*.zip
